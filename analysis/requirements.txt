@@ -1,0 +1,3 @@
+
+# The evaluation script uses Python's standard library.
+# No third-party packages are required.

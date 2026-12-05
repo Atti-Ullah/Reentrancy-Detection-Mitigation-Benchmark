@@ -1,0 +1,5 @@
+
+contract_id,file,contract_name,role,description
+RV-001,src/VulnerableVault.sol,VulnerableVault,vulnerable_target,Withdrawal performs an external call before updating the user's balance.
+RV-002,src/ProtectedVault.sol,ProtectedVault,protected_target,Withdrawal updates the user's balance before making the external call.
+RV-003,src/ReentrancyAttacker.sol,ReentrancyAttacker,attacker_fixture,Attacker contract used to test reentrant behavior against both vaults.

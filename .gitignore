@@ -1,0 +1,27 @@
+
+# Foundry build output
+out/
+cache/
+broadcast/
+
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local experiment output
+reports/metrics.json
+reports/metrics.md

@@ -1,0 +1,5 @@
+
+contract_id,actual_vulnerable,vulnerability_type,mitigation
+RV-001,1,reentrancy,none
+RV-002,0,none,checks_effects_interactions
+RV-003,0,attacker_fixture,not_applicable
